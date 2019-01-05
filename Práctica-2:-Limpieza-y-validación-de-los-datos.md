@@ -2,7 +2,7 @@
 
 # Ficheros:
 
-## [dieconji-practica2.pdf](https://github.com/dieconji/titanic/tree/master/src/dieconji-practica2.pdf)
+## [dieconji-practica2.pdf](https://github.com/dieconji/titanic/tree/master/dieconji-practica2.pdf)
 Fichero PDF con las respuestas a las preguntas y los nombres de los componentes del grupo
 
 ## [dieconji-practica2.ipynb](https://github.com/dieconji/titanic/tree/master/src/dieconji-practica2.ipynb)
